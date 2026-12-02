@@ -1,0 +1,33 @@
+{
+  "name": "bradtipper/silverstripe-maintenance-mode",
+  "description": "A maintenance mode for Silverstripe 6 sites: a switch, a message or page, a schedule and an audience, set in the CMS.",
+  "type": "silverstripe-vendormodule",
+  "license": "BSD-3-Clause",
+  "keywords": ["silverstripe", "maintenance", "coming soon", "cms", "siteconfig"],
+  "homepage": "https://github.com/brad-tipper/silverstripe-maintenance-mode",
+  "require": {
+    "php": "^8.3",
+    "silverstripe/framework": "^6.0",
+    "silverstripe/cms": "^6.0",
+    "silverstripe/siteconfig": "^6.0",
+    "symbiote/silverstripe-queuedjobs": "^6"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.3"
+  },
+  "suggest": {
+    "bradtipper/silverstripe-cloudflare-page-cache": "Refreshes the page cache and the Cloudflare edge when maintenance starts or ends"
+  },
+  "autoload": {
+    "psr-4": {
+      "BradTipper\\MaintenanceMode\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "BradTipper\\MaintenanceMode\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

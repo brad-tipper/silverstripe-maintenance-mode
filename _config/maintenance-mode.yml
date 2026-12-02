@@ -1,0 +1,9 @@
+---
+Name: maintenance-mode
+---
+SilverStripe\SiteConfig\SiteConfig:
+  extensions:
+    - BradTipper\MaintenanceMode\MaintenanceSettings
+SilverStripe\CMS\Controllers\ContentController:
+  extensions:
+    - BradTipper\MaintenanceMode\MaintenanceControllerExtension
