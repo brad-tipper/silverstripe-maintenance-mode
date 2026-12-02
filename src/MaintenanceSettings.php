@@ -4,6 +4,7 @@ namespace BradTipper\MaintenanceMode;
 
 use SilverStripe\CMS\Model\SiteTree;
 use SilverStripe\Core\Extension;
+use SilverStripe\Core\Validation\ValidationResult;
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\Forms\DatetimeField;
 use SilverStripe\Forms\DropdownField;
@@ -12,7 +13,6 @@ use SilverStripe\Forms\HTMLEditor\HTMLEditorField;
 use SilverStripe\Forms\LiteralField;
 use SilverStripe\Forms\OptionsetField;
 use SilverStripe\Forms\TreeDropdownField;
-use SilverStripe\Model\ValidationResult;
 use SilverStripe\SiteConfig\SiteConfig;
 use Symbiote\QueuedJobs\Services\QueuedJobService;
 
@@ -52,8 +52,8 @@ class MaintenanceSettings extends Extension
                 'message' => 'A message',
                 'page' => 'A page (shown as the coming soon page)',
             ]),
-            HTMLEditorField::create('MaintenanceMessage', 'Message')->setRows(8),
-            TreeDropdownField::create('MaintenancePageID', 'Page', SiteTree::class)
+            HTMLEditorField::create('MaintenanceMessage', 'Message (when showing a message)')->setRows(8),
+            TreeDropdownField::create('MaintenancePageID', 'Page (when showing a page)', SiteTree::class)
                 ->setDescription('Must be published. Full screen shows it instead of the site; the notice bar links to it.'),
             DatetimeField::create('MaintenanceStartsAt', 'Starts')
                 ->setDescription('Optional. Server time.'),
