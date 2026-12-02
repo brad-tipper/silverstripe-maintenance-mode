@@ -54,7 +54,9 @@ class MaintenanceSettings extends Extension
             ]),
             HTMLEditorField::create('MaintenanceMessage', 'Message (when showing a message)')->setRows(8),
             TreeDropdownField::create('MaintenancePageID', 'Page (when showing a page)', SiteTree::class)
-                ->setDescription('Must be published. Full screen shows it instead of the site; the notice bar links to it.'),
+                ->setDescription(
+                    'Must be published. Full screen shows it instead of the site; the notice bar links to it.'
+                ),
             DatetimeField::create('MaintenanceStartsAt', 'Starts')
                 ->setDescription('Optional. Server time.'),
             DatetimeField::create('MaintenanceEndsAt', 'Ends')

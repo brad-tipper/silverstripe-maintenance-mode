@@ -41,7 +41,7 @@ class MaintenanceControllerExtension extends Extension
     }
 
     /** The notice bar for the top of every page. Add `$MaintenanceNotice` to the page template. */
-    public function MaintenanceNotice(): ?DBHTMLText
+    public function maintenanceNotice(): ?DBHTMLText
     {
         $notice = Maintenance::notice();
         if (!$notice || $notice->mode !== Mode::NoticeBar || !$notice->appliesTo(Security::getCurrentUser())) {

@@ -17,7 +17,8 @@ class NoticeTest extends TestCase
 
     public function testToArrayUsesNullsForMissingParts(): void
     {
-        $notice = new Notice(Mode::NoticeBar, Audience::Everyone, '', 7, 'Coming soon', 'https://example.test/soon', null, null);
+        $url = 'https://example.test/soon';
+        $notice = new Notice(Mode::NoticeBar, Audience::Everyone, '', 7, 'Coming soon', $url, null, null);
         $data = $notice->toArray();
 
         $this->assertSame('notice-bar', $data['mode']);
