@@ -22,7 +22,7 @@ Maintenance is on when the switch is on and the current time is inside the dates
 
 ## On the website
 
-- **Full screen with a message** answers every public page with a `503` and a `Retry-After` header when an end time is set.
+- **Full screen with a message** shows only your message (no heading: add one in the editor if you want it) and answers every public page with a `503` and a `Retry-After` header when an end time is set.
 - **Full screen with a page** sends visitors to that page (`302`); the page itself stays reachable.
 - **Notice bar**: add `$MaintenanceNotice` to the page template, just inside `<body>`.
 
