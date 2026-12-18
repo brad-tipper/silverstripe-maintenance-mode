@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-maintenance-mode
 
 A maintenance mode for Silverstripe 6 sites, set in the CMS: a switch, a message or a page, a start and end time, how to show it and who sees it.
